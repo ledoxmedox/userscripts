@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Floating Search Button
-// @version      6.7
-// @description  
+// @version      0.1
+// @description  buh
 // @author       ledoxmedox
 // @match        *://*.imdb.com/*
 // @match        *://*.myanimelist.net/*
@@ -9,6 +9,7 @@
 // @icon         https://www.google.com/s2/favicons?sz=64&domain=bing.com
 // @grant        GM_addStyle
 // @grant        GM_openInTab
+// @updateURL    https://github.com/ledoxmedox/floatingsearch/raw/refs/heads/main/floatingsearch.user.js
 // ==/UserScript==
 
 (function() {
