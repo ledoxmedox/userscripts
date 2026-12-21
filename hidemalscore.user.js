@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         Hide MyAnimeList Score
-// @version      0.5
+// @version      0.6
 // @description  Hide the score on MyAnimeList
 // @author       ledoxmedox
 // @match        https://myanimelist.net/*
@@ -10,8 +10,8 @@
 // @grant        GM_setValue
 // @grant        GM_getValue
 // @icon         https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://myanimelist.net&size=64
-// @updateURL    https://github.com/ledoxmedox/hide-mal-score/raw/master/tampermonkey/download.user.js
-// @downloadURL  https://github.com/ledoxmedox/hide-mal-score/raw/master/tampermonkey/download.user.js
+// @updateURL    https://github.com/ledoxmedox/userscripts/raw/refs/heads/main/hidemalscore.user.js
+// @downloadURL  https://github.com/ledoxmedox/userscripts/raw/refs/heads/main/hidemalscore.user.js
 // ==/UserScript==
 
 (function() {
