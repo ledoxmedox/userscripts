@@ -9,6 +9,7 @@
 // @icon         https://www.google.com/s2/favicons?sz=64&domain=bing.com
 // @grant        GM_addStyle
 // @grant        GM_openInTab
+// @downloadURL  https://github.com/ledoxmedox/floatingsearch/raw/refs/heads/main/floatingsearch.user.js
 // @updateURL    https://github.com/ledoxmedox/floatingsearch/raw/refs/heads/main/floatingsearch.user.js
 // ==/UserScript==
 
