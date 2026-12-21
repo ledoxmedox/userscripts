@@ -8,6 +8,8 @@
 // @match        https://www.uta-net.com/*
 // @icon         https://www.google.com/s2/favicons?sz=64&domain=kusonime.com
 // @grant        none
+// @downloadURL  https://github.com/ledoxmedox/userscripts/raw/refs/heads/main/forcerightclick.user.js
+// @updateURL    https://github.com/ledoxmedox/userscripts/raw/refs/heads/main/forcerightclick.user.js
 // @run-at       document-start
 // ==/UserScript==
 
