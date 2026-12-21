@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         Floating Search Button
-// @version      0.1
+// @version      0.2
 // @description  buh
 // @author       ledoxmedox
 // @match        *://*.imdb.com/*
