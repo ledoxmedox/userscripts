@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         Floating Search Button
-// @version      0.2
+// @version      0.3
 // @description  buh
 // @author       ledoxmedox
 // @match        *://*.imdb.com/*
@@ -48,7 +48,7 @@
 
     const buttonsConfigMap = {
         'www.imdb.com': [
-            { id: 'floatingSearchButton1', text: 'YTS', searchUrl: 'https://yts.mx/browse-movies/' },
+            { id: 'floatingSearchButton1', text: 'YTS', searchUrl: 'https://yts.pw/browse-movies/' },
             { id: 'floatingSearchButton2', text: '1337X', searchUrl: 'https://1377x.to/search/' },
             { id: 'floatingSearchButton3', text: 'YouTube', searchUrl: 'https://www.youtube.com/results?search_query=' },
         ],
